@@ -42,9 +42,6 @@
    - 패스워드(pwd) / id와 동일하게 not null을 주어서 하려면 랜덤값을 넣거나 ... 
    - 닉네임(nickName) / 중복불가로 처리해야 됨(최소 4자 ~ 최고 12자?)
    - 이메일(email) / 이메일 정보
-   - 소셜 가입여부(isSocial) 
-   - 소셜 정보(social) / github, tiwtter, facebook ..etc
-   - 유저 토큰 정보(accessToken) / 소셜연동
    - 회원가입일(regDate)
    - 회원 등급(level) / Domain 관계 설정(JOIN)
 
@@ -52,6 +49,11 @@
   - 회원 시퀀스(Member.seq) [FK]
   - 포인트(point) / 몇 포인트를 기준으로 해서 등급을 산정할건지 정해야 됨 
   - 등급(level) / [참조] (#요구사항)
+
+ * 소셜(Social)
+  - 회원 시퀀스(Member.seq) [FK]
+  - 소셜 정보(type) / github, tiwtter, facebook ..etc
+  - 유저 토큰 정보(accessToken) / 소셜 accessToken정보 
 
  * 로그인 히스토리(SigninLog)
   - 회원 시퀀스(Member.seq) [FK]
