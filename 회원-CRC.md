@@ -28,14 +28,17 @@
 회원정보를 알고 있음 | 회원
 쿠폰 삭제 | 
 
+ - 추가 고려 
+  닉네임 / API 토큰(접근) / 등급 분산 고려 / 기존 회원의 소셜 연동 방법 / 로그인 로그를 위한 별도의 테이블도 고려 
+
 # 도메인
  * 회원(Member)
    - 시퀀스(seq)[PK]
    - 아이디(id)[Unique Key] / not null로 줄려면 accessToken이나 랜덤한 값을 넣거나..
-   - 패스워드(pwd)
-   - 이메일(email)
-   - 회원 등급(level)
-   - 소셜 가입여부(isSocial)
+   - 패스워드(pwd) / id와 동일하게 not null을 주어서 하려면 랜덤값을 넣거나 ... 
+   - 이메일(email) / 이메일 정보 
+   - 회원 등급(level) / 포인트별 등급 계산
+   - 소셜 가입여부(isSocial) / 
    - 소셜 정보(social) / github, tiwtter, facebook ..etc
    - 유저 토큰 정보(accessToken) / 소셜연동
    - 회원가입일(regDate)
