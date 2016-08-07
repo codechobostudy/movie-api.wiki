@@ -1,0 +1,21 @@
+리뷰(MOVIE_REVIEW)
+
+[width="300px" options="header,asciidoc"]
+|=================
+2+^| 리뷰
+|시퀀스     | seq (PK)
+|작성자ID  |  memberId
+|등록일     | regDate
+|공감 count | likeCount
+|비공감 count | hateCount
+리뷰내용 | review
+|영화ID | movieId
+|=================
+
+[width="300px" options="header,asciidoc"]
+|=================
+2+^| 평점
+|시퀀스| seq (PK)
+|리뷰   | reviewId (FK)
+|작성자 | memberId
+|평점  | grade
